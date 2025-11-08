@@ -3,6 +3,9 @@
 A fully functional frontend-only shopping cart application built with React, Vite, and Tailwind CSS. Perfect for e-commerce UI screening assignments.
 
 ![preview](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
 
 ## Features
 
@@ -27,11 +30,13 @@ A fully functional frontend-only shopping cart application built with React, Vit
 
 ### Installation
 
+### for frontend
 \`\`\`bash
+cd frontend
 npm install
 \`\`\`
 
-### Development
+### running
 
 \`\`\`bash
 npm run dev
@@ -39,10 +44,13 @@ npm run dev
 
 The app will open at `http://localhost:5173`
 
-### Build for Production
+
+### for backend
 
 \`\`\`bash
-npm run build
+cd backend
+npm install
+npx nodemon server.js
 \`\`\`
 
 ## Project Structure
@@ -51,12 +59,12 @@ npm run build
 src/
 ├── main.jsx              # React entry point
 ├── App.jsx               # Main app component with state management
-├── index.css             # Tailwind and global styles
-└── components/
-    ├── ProductGrid.jsx   # Products display grid
-    ├── CartView.jsx      # Shopping cart view
-    ├── Checkout.jsx      # Checkout form component
-    └── ReceiptModal.jsx  # Order confirmation modal
+├── frontend            # Tailwind and global styles
+    └── components/
+        ├── ProductGrid.jsx   # Products display grid
+        ├── CartView.jsx      # Shopping cart view
+        ├── Checkout.jsx      # Checkout form component
+        └── ReceiptModal.jsx  # Order confirmation modal
 
 index.html               # HTML entry point
 vite.config.js          # Vite configuration
@@ -78,7 +86,6 @@ postcss.config.js       # PostCSS configuration
 ✅ Professional Tailwind CSS styling
 ✅ Smooth transitions and hover effects
 ✅ Error handling and validation
-✅ 100% pure JSX (no TypeScript)
 
 ## How to Use
 
@@ -156,28 +163,5 @@ Pure Tailwind CSS with:
 - Input validation on forms
 - Type-safe number parsing
 - Proper formatting of currency values
-
-## Deployment
-
-### Vercel (Recommended)
-1. Push to GitHub
-2. Connect repository to Vercel
-3. Deploy with one click
-
-### Other Hosting
-1. Run `npm run build`
-2. Deploy `dist` folder to any static hosting service
-
-## Future Enhancements
-
-- Add to favorites feature
-- Product search and filtering
-- Payment gateway integration
-- User authentication
-- Order history
-- Product reviews
-- Wishlist functionality
-
----
 
 **Ready to use for your e-commerce screening assignment!**
